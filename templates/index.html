@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gradient-to-br from-gray-900 to-gray-700 text-white min-h-screen flex items-center justify-center">
+        <div class="bg-gray-800 p-8 rounded-2xl shadow-2xl w-[480px] text-center">
+            <h1 class="text-2xl font-bold mb-4">Object Detection</h1>
+            <div class="flex gap-2 mb-4">
+                <button onclick="showUpload()" class="bg-blue-500 px-3 py-2 rounded w-full">Upload</button>
+                <button onclick="showLive()" class="bg-green-500 px-3 py-2 rounded w-full">Live</button>
+            </div>
+            <div id="uploadSection">
+                <input type="file" id="fileInput" class="mb-4 w-full">
+                <button onclick="detectImage()" class="bg-blue-600 px-4 py-2 rounded w-full">Detect</button>
+            </div>
+            <div id="liveSection" class="hidden">
+                <video id="video" autoplay class="rounded mt-2"></video>
+                <button onclick="captureFrame()" class="bg-green-600 px-4 py-2 rounded w-full">Capture & Detect</button>
+            </div>
+            <img id="resultImage" class="mt-4 rounded hidden"/>
+            <div id="labels" class="mt-3 text-sm"></div>
+        </div>
+        <script src="/static/script.js"></script>
+    </body>
+</html>
